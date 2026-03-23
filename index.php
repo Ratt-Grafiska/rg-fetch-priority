@@ -12,16 +12,11 @@ With this plugin, users can easily configure the fetchpriority setting directly 
 - Auto – Allows the browser to decide the priority dynamically.
 
 By using this feature, developers and content creators can fine-tune image loading strategies to improve page speed and user experience.
-Version: 1.0.6
+Version: 2026.03.23.01
 Author: Johan Wistbacka
 Author URI: https://wistbacka.se
 License: GPL2
 */
-
-// Initiera uppdateraren
-if (!class_exists("RgGitUpdater")) {
-  require_once plugin_dir_path(__FILE__) . "rg-git-updater.php";
-}
 
 require_once plugin_dir_path(__FILE__) . "fetch-priority-plugin.php";
 
